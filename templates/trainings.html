@@ -1,24 +1,45 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>ITI Trainings</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
-</head>
+{% extends "base.html" %}
 
-<body>
+{% block content %}
 
-<h1>ITI Training Programs</h1>
+<div class="container">
 
-<ul>
-<li>AI & Data Science</li>
-<li>Full Stack Development</li>
-<li>Cloud Computing</li>
-<li>Cyber Security</li>
-<li>DevOps Engineering</li>
-<li>Mobile Development</li>
-</ul>
+<h1 class="section-title">Training Programs</h1>
 
-<a href="/">Back</a>
+<div class="cards">
 
-</body>
-</html>
+<div class="card">
+<h3>Artificial Intelligence</h3>
+<p>Machine Learning, Deep Learning and Data Science.</p>
+</div>
+
+<div class="card">
+<h3>Cloud Computing</h3>
+<p>AWS, Azure and DevOps technologies.</p>
+</div>
+
+<div class="card">
+<h3>Cyber Security</h3>
+<p>Network security and penetration testing.</p>
+</div>
+
+<div class="card">
+<h3>Software Development</h3>
+<p>Full Stack Development and Mobile Apps.</p>
+</div>
+
+<div class="card">
+<h3>Data Engineering</h3>
+<p>ETL, Spark, Databricks and Big Data.</p>
+</div>
+
+<div class="card">
+<h3>Embedded Systems</h3>
+<p>IoT and hardware-software integration.</p>
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

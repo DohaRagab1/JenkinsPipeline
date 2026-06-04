@@ -1,30 +1,45 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>ITI Branches</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
-</head>
+{% extends "base.html" %}
 
-<body>
+{% block content %}
 
-<h1>ITI Branches</h1>
+<div class="container">
 
-<ul>
-<li>Cairo</li>
-<li>Alexandria</li>
-<li>Assiut</li>
-<li>Mansoura</li>
-<li>Ismailia</li>
-<li>Aswan</li>
-<li>Minya</li>
-<li>Port Said</li>
-<li>Sohag</li>
-<li>Qena</li>
-<li>Luxor</li>
-<li>Fayoum</li>
-</ul>
+<h1 class="section-title">ITI Branches</h1>
 
-<a href="/">Back</a>
+<div class="cards">
 
-</body>
-</html>
+<div class="card">
+<h3>Cairo</h3>
+<p>Smart Village Headquarters</p>
+</div>
+
+<div class="card">
+<h3>Alexandria</h3>
+<p>Serving northern Egypt ICT talents.</p>
+</div>
+
+<div class="card">
+<h3>Assiut</h3>
+<p>Supporting Upper Egypt innovation.</p>
+</div>
+
+<div class="card">
+<h3>Minya</h3>
+<p>Advanced technical training programs.</p>
+</div>
+
+<div class="card">
+<h3>Mansoura</h3>
+<p>Industry-oriented ICT education.</p>
+</div>
+
+<div class="card">
+<h3>Ismailia</h3>
+<p>Preparing future digital professionals.</p>
+</div>
+
+</div>
+
+</div>
+
+{% endblock %}

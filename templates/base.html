@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ITI Portal</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static',filename='style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <div class="logo">ITI</div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About ITI</a></li>
+        <li><a href="/branches">Branches</a></li>
+        <li><a href="/trainings">Trainings</a></li>
+    </ul>
+</nav>
+
+{% block content %}
+{% endblock %}
+
+<footer class="footer">
+    <p>Information Technology Institute (ITI) - CI/CD Project using Jenkins & Docker</p>
+</footer>
+
+</body>
+</html>
