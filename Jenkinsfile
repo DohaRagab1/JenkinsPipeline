@@ -11,7 +11,8 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/DohaRagab1/JenkinsPipeline.git'
+                git branch: 'main',
+                    url: 'https://github.com/DohaRagab1/JenkinsPipeline.git'
             }
         }
 
